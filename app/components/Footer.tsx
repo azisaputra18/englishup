@@ -112,7 +112,7 @@ export default function Footer() {
             color: "#64748b",
           }}
         >
-          © {new Date().getFullYear()} EnglishUp. Built for English Learning.
+          © {new Date().getFullYear()} Azi Saputra. Built for English Learning.
         </div>
       </div>
     </footer>
